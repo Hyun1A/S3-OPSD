@@ -1,0 +1,15 @@
+torch==2.11.0
+transformers==5.14.1
+trl==1.9.2
+vllm==0.25.1
+peft==0.20.0
+accelerate==1.11.0
+datasets==5.0.1
+huggingface_hub==1.26.0
+safetensors==0.8.0
+math-verify==0.8.0
+pandas==2.3.3
+numpy==2.2.6
+pyarrow==25.0.0
+PyYAML==6.0.3
+pytest==8.4.2
